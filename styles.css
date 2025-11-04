@@ -1,0 +1,109 @@
+.floating-slideshow {
+    position: fixed;
+    left: 50%;
+    bottom: 50px;
+    transform: translateX(-50%);
+    width: 420px;
+    background: #1a1a1a;
+    border: 2px solid #a8002c;
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(168, 0, 44, 0.4);
+    overflow: hidden;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.floating-slideshow:hover {
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 12px 40px rgba(168, 0, 44, 0.55);
+}
+
+.floating-slideshow .slides {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.floating-slideshow .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+    opacity: 0;
+    z-index: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.floating-slideshow .slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.floating-slideshow .caption {
+    background: #a8002c;
+    color: #fff;
+    padding: 12px 16px;
+    text-align: center;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1em;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    letter-spacing: 0.4px;
+}
+
+.floating-slideshow .slide-controls {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.floating-slideshow .slide-controls button {
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    padding: 6px 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+.floating-slideshow .slide-controls button:hover {
+    background: #fff200;
+    color: #a8002c;
+    transform: scale(1.1);
+}
+
+@media (max-width: 900px) {
+    .floating-slideshow {
+        width: 340px;
+        bottom: 40px;
+    }
+
+    .floating-slideshow .slides {
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .floating-slideshow {
+        width: 90%;
+        bottom: 20px;
+    }
+
+    .floating-slideshow .slides {
+        height: 170px;
+    }
+}

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>review chainsaw man the movie reze arc</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #3a0a18 100%);
+            color: #eee;
+        }
+        header {
+            background: #1a1a1a;
+            border-bottom: 2px solid #a8002c;
+            padding: 18px 0 10px 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(168,0,44,0.08);
+            position: relative;
+            z-index: 10;
+        }
+        .logo {
+            font-size: 1.3em;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #a8002c;
+            font-family: 'Montserrat', Arial, sans-serif;
+            text-shadow: 1px 1px 0 #222;
+        }
+      
+        nav {
+            width: 100%;
+            min-height: 54px;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 4px;
+            background: url('https://c4.wallpaperflare.com/wallpaper/424/216/1017/power-chainsaw-man-chainsaw-man-manga-hd-wallpaper-preview.jpg') center/cover no-repeat, #1a1a1a;
+            border-radius: 0;
+            box-shadow: 0 2px 8px rgba(168,0,44,0.08);
+            border: none;
+            position: relative;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 1.05em;
+            font-family: 'Montserrat', Arial, sans-serif;
+            padding: 10px 22px;
+            border-radius: 8px;
+            background: rgba(168,0,44,0.18);
+            transition: background 0.2s, color 0.2s;
+            border: none;
+        }
+
+        nav a:hover {
+            background: #a8002c;
+            color: #fff200;
+        }
+        .headline {
+            max-width: 900px;
+            margin: 32px auto 0 auto;
+            background: #222;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(168,0,44,0.12);
+            overflow: hidden;
+            border: none;
+        }
+        .slideshow {
+            position: relative;
+            width: 100%;
+            height: 320px;
+            background: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .slides {
+            position: relative;
+            width: 70%;
+            height: 320px;
+            z-index: 1;
+        }
+        .slide {
+            display: none;
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            position: absolute;
+            left: 0;
+            top: 0;
+            transition: opacity 0.5s;
+            opacity: 0;
+            border-top-left-radius: 18px;
+            border-bottom-left-radius: 18px;
+            box-shadow: 2px 0 12px rgba(168,0,44,0.13);
+        }
+        .slide.active {
+            display: block;
+            opacity: 1;
+            z-index: 1;
+        }
+        .slideshow-frame {
+            width: 30%;
+            height: 320px;
+            background: linear-gradient(135deg, #a8002c 60%, #222 100%);
+            border-top-right-radius: 18px;
+            border-bottom-right-radius: 18px;
+            border-left: 6px solid #a8002c;
+            box-shadow: 4px 0 16px rgba(168,0,44,0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .frame-text {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 1.2em;
+            color: #fff;
+            text-align: center;
+            padding: 0 16px;
+        }
+        .slide-controls {
+            position: static;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+            margin-top: 16px;
+            pointer-events: auto;
+        }
+
+        .slide-controls button {
+            background: #222;
+            color: #a8002c;
+            border: 2px solid #a8002c;
+            border-radius: 24px;
+            font-size: 1em;
+            padding: 8px 32px;
+            cursor: pointer;
+            font-family: 'Montserrat', Arial, sans-serif;
+            box-shadow: 0 2px 8px rgba(168,0,44,0.08);
+            transition: background 0.2s, color 0.2s, border-color 0.2s;
+        }
+
+        .slide-controls button:hover {
+            background: #a8002c;
+            color: #fff;
+            border-color: #fff200;
+        }
+        .headline-title {
+            font-size: 2em;
+            font-weight: bold;
+            margin: 24px 32px 8px 32px;
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: #a8002c;
+            text-shadow: 1px 1px 0 #222;
+        }
+        .headline-desc {
+            font-size: 1.1em;
+            margin: 0 32px 24px 32px;
+            color: #fff;
+        }
+        .main-content {
+            max-width: 900px;
+            margin: 32px auto;
+            display: flex;
+            gap: 32px;
+        }
+        .articles {
+            flex: 2;
+        }
+        .article {
+            background: #222;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            padding: 24px;
+            box-shadow: 0 4px 16px rgba(168,0,44,0.10);
+            border: none;
+            transition: box-shadow 0.2s;
+        }
+        .article:hover {
+            box-shadow: 0 8px 32px rgba(168,0,44,0.18);
+        }
+        .article-title {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: #a8002c;
+        }
+        .article-meta {
+            font-size: 0.95em;
+            color: #ffd6e0;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+        .article-content {
+            font-size: 1.05em;
+            color: #fff;
+            line-height: 1.7;
+        }
+        .sidebar {
+            flex: 1;
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            height: fit-content;
+            border: none;
+        }
+        .sidebar-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 16px;
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: #00796b;
+        }
+        .sidebar-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .sidebar-list li {
+            margin-bottom: 12px;
+        }
+        .sidebar-list a {
+            color: #222;
+            text-decoration: none;
+            font-size: 1em;
+            transition: color 0.2s;
+        }
+        .sidebar-list a:hover {
+            color: #00796b;
+        }
+    
+        .floating-slideshow {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            width: 180px;
+            max-width: 80vw;
+            background: #222;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(168,0,44,0.12);
+            z-index: 999;
+            overflow: hidden;
+            border: 2px solid #a8002c;
+            transition: box-shadow 0.2s, width 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .floating-slideshow .slides {
+            width: 100%;
+            height: 90px;
+            position: relative;
+        }
+
+        .floating-slideshow .slide {
+            width: 100%;
+            height: 90px;
+            border-radius: 12px;
+            position: absolute;
+            left: 0;
+            top: 0;
+            object-fit: cover;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+
+        .floating-slideshow .slide.active {
+            display: block;
+            opacity: 1;
+        }
+
+        .floating-slideshow .slide-controls {
+            position: absolute;
+            width: 100%;
+            top: 50%;
+            left: 0;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            pointer-events: none;
+        }
+
+        .floating-slideshow .slide-controls button {
+            background: #a8002c;
+            color: #fff;
+            border: none;
+            font-size: 1em;
+            padding: 4px 8px;
+            border-radius: 50%;
+            cursor: pointer;
+            pointer-events: auto;
+            transition: background 0.2s;
+        }
+
+        .floating-slideshow .slide-controls button:hover {
+            background: #fff200;
+            color: #a8002c;
+        }
+
+        .floating-slideshow .caption {
+            padding: 12px 16px;
+            font-size: 1em;
+            color: #fff;
+            background: #a8002c;
+            border-bottom-left-radius: 16px;
+            border-bottom-right-radius: 16px;
+            word-break: break-word;
+        }
+        
+        .container-spotify {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 24px;
+          justify-content: center;
+          align-items: center;
+          margin: 40px auto;
+          max-width: 1100px;
+          width: 100%;
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .card-spotify {
+          position: relative;
+          width: 180px;
+          height: 180px;
+          background: #a8002c;
+          border-radius: 18px;
+          overflow: hidden;
+          box-shadow: 0 4px 24px rgba(168,0,44,0.12);
+          transition: box-shadow 0.2s;
+          cursor: pointer;
+          display: flex;
+          align-items: flex-end;
+          justify-content: center;
+          margin-bottom: 16px;
+        }
+        .card-spotify img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform 0.35s cubic-bezier(.25,.8,.25,1);
+          will-change: transform;
+          display: block;
+        }
+        .card-spotify:hover img {
+          transform: scale(1.13);
+        }
+        .card-spotify:active img {
+          transform: scale(1.09);
+        }
+        .label-spotify {
+          position: absolute;
+          left: 12px;
+          bottom: 12px;
+          background: #222;
+          color: #fff;
+          padding: 8px 16px;
+          border-radius: 12px;
+          font-size: 1em;
+          font-family: 'Montserrat', Arial, sans-serif;
+          font-weight: 500;
+          letter-spacing: 1px;
+          box-shadow: 0 2px 8px rgba(168,0,44,0.18);
+          pointer-events: none;
+        }
+        .label-spotify.cyan { background: blue; }
+        .label-spotify.yellow { background: #ffd60a;}
+        .label-spotify.red { background: #ef233c; }
+        .label-spotify.pink { background: #e75480; }
+        .label-spotify.green { background: #43aa8b; }
+        @media (max-width: 700px) {
+          .container-spotify {
+            gap: 12px;
+            padding-left: 8px;
+            padding-right: 8px;
+          }
+          .card-spotify {
+            width: 44vw;
+            height: 44vw;
+            min-width: 120px;
+            min-height: 120px;
+            max-width: 180px;
+            max-height: 180px;
+          }
+        }
+        @media (max-width: 500px) {
+          .container-spoify {
+            gap: 8px;
+            padding-left: 4px;
+            padding-right: 4px;
+          }
+          .card-spotify {
+            width: 90vw;
+            height: 90vw;
+            min-width: 100px;
+            min-height: 100px;
+            max-width: 160px;
+            max-height: 160px;
+          }
+        }
+        .bg-vertical {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+    display: flex;
+}
+.bg-vertical .bg-left {
+    flex: 0 0 20%;
+    max-width: 20vw;
+    min-width: 0;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/7b3d2bf0-fd97-475d-af84-c089b252445e/des7krc-4c716580-579a-4ca4-a631-a360b4f9be65.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83YjNkMmJmMC1mZDk3LTQ3NWQtYWY4NC1jMDg5YjI1MjQ0NWUvZGVzN2tyYy00YzcxNjU4MC01NzlhLTRjYTQtYTYzMS1hMzYwYjRmOWJlNjUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GON-CsLYrxa2V3ds5Wt9F8XKGVbnPXaeQKjf_TefUls');
+}
+.bg-vertical .bg-center {
+    flex: 0 0 60%;
+    max-width: 60vw;
+    min-width: 0;
+    height: 100%;
+    background: linear-gradient(135deg, #1a1a1a 0%, #3a0a18 100%);
+}
+.bg-vertical .bg-right {
+    flex: 0 0 20%;
+    max-width: 20vw;
+    min-width: 0;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('https://i.pinimg.com/736x/6b/59/35/6b59355f362458e87b74e0a333b54330.jpg');
+}
+
+body > *:not(.bg-vertical) {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 900px) {
+    .bg-vertical .bg-left,
+    .bg-vertical .bg-right {
+        flex: 0 0 10%;
+        max-width: 10vw;
+    }
+    .bg-vertical .bg-center {
+        flex: 0 0 80%;
+        max-width: 80vw;
+    }
+}
+@media (max-width: 600px) {
+    .bg-vertical .bg-left,
+    .bg-vertical .bg-right {
+        display: none;
+    }
+    .bg-vertical .bg-center {
+        flex: 1 1 100vw;
+        max-width: 100vw;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="bg-vertical">
+        <div class="bg-left"></div>
+        <div class="bg-center"></div>
+        <div class="bg-right"></div>
+    </div>
+    <header>
+        <div class="logo">Review Chainsaw Man The Movie: Reze Arc</div>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#">Pribadi</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+    <section class="headline">
+        <div class="slideshow">
+            <div class="slides">
+                <img src="https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/chainsaw-man.jpg?w=1200&h=628&fit=crop" class="slide active" alt="Slide 1">
+                <img src="https://theprytania.static.cinesync.io/images/movie/dh0dLVLDLqUKhtytCFjkf3EHeJI.webp" class="slide" alt="Slide 2">
+                <div class="slide-controls">
+                </div>
+            </div>
+            <div class="slideshow-frame">
+                <div class="frame-text">
+                    <b>Review Movie</b><br>
+                    Senin, 13 Oktober 2025<br>
+                    <span style="font-size:0.50em;color:white;">
+                </div>
+            </div>
+        </div>
+        <div class="headline-title">Berita Utama Hari Ini</div>
+        <div class="headline-desc">Review Chainsaw Man The Movie: Reze Arc, Romansa Singkat yang Berubah Menjadi Tragedi</div>
+    </section>
+
+    <div class="container-spotify">
+      <div class="card-spotify">
+        <img src="https://cdn.kyou.id/items/305776-set-of-4-zoff-x-bocchi-the-rock-collaboration-glasses-frames-kessoku-band-special-box.jpg" alt="Daily Mix 01">
+        <span class="label-spotify cyan">Daily Mix<br><strong>01</strong></span>
+      </div>
+      <div class="card-spotify">
+        <img src="https://cdn.kyou.id/items/305775-set-of-4-zoff-x-bocchi-the-rock-collaboration-glasses-frames-kessoku-band-special-box.jpg" alt="Daily Mix 02">
+        <span class="label-spotify yellow">Daily Mix<br><strong>02</strong></span>
+      </div>
+      <div class="card-spotify">
+        <img src="https://cdn.kyou.id/items/305777-set-of-4-zoff-x-bocchi-the-rock-collaboration-glasses-frames-kessoku-band-special-box.jpg" alt="Daily Mix 03">
+        <span class="label-spotify red">Daily Mix<br><strong>03</strong></span>
+      </div>
+      <div class="card-spotify">
+        <img src="https://cdn.kyou.id/items/305774-set-of-4-zoff-x-bocchi-the-rock-collaboration-glasses-frames-kessoku-band-special-box.jpg" alt="Daily Mix 04">
+        <span class="label-spotify pink">Daily Mix<br><strong>04</strong></span>
+      </div>
+    </div>
+
+    <div class="main-content">
+        <div class="articles">
+            <div class="article">
+                <div class="article-title">Studio MAPPA Kembali Unjuk Gigi Lewat Chainsaw Man The Movie: Reze Arc</div>
+                <div class="article-meta">Senin, 13 Oktober 2025</div>
+                <div class="article-content">
+                    <strong>Studio MAPPA kembali menegaskan posisinya sebagai raksasa industri anime</strong> lewat perilisan <em>Chainsaw Man The Movie: Reze Arc</em>. Film berdurasi 100 menit ini mulai tayang di seluruh jaringan bioskop Indonesia pada 26 September 2025, mengadaptasi salah satu arc paling populer karya Tatsuki Fujimoto. Kisah Denji berlanjut setelah musim pertama, dan menariknya, <span style="color:#00796b;font-weight:bold;">Reze Arc</span> juga ramah untuk penonton baru yang ingin mengenal dunia brutal Chainsaw Man.
+
+    <br><br>
+    <strong>Romansa Hangat yang Berubah Jadi Mimpi Buruk</strong><br>
+    Cerita berfokus pada pertemuan Denji, remaja pemburu iblis dengan impian sederhana, dan Reze, barista berambut ungu yang memancarkan pesona misterius. Hubungan mereka diawali dengan kehangatan khas kisah remaja: percakapan canggung, kencan sederhana, hingga momen manis ketika Denji belajar berenang. Namun, seperti ciri khas Fujimoto, kehangatan itu tak bertahan lama. Di balik senyum lembut Reze tersembunyi rahasia berbahaya. Dalam sekejap, kisah romansa berubah menjadi tragedi penuh ledakan, darah, dan pertarungan intens yang mengguncang emosi penonton.
+
+    <br><br>
+    <strong>Kualitas Visual dan Atmosfer yang Menakjubkan</strong><br>
+    MAPPA kembali menunjukkan keahlian animasi mereka dengan visual yang detail dan dinamis. Setiap adegan, baik yang penuh aksi maupun yang tenang dan emosional, tersaji dengan transisi mulus dan koreografi yang memanjakan mata. Musik garapan Kensuke Ushio memperkuat atmosfer film: alunan lembut mengiringi momen romantis, sementara orkestra megah dan efek suara trippy menciptakan sensasi surreal khas Chainsaw Man. <span style="color:#ef233c;">Kombinasi audio-visual ini menjadikan setiap adegan terasa hidup dan berkesan.</span>
+
+    <br><br>
+    <strong>Karakter yang Menghidupkan Cerita</strong><br>
+    Reze menjadi sorotan utama dengan akting suara Reina Ueda yang berhasil menampilkan karakter kompleks: menggoda, lugu, namun berbahaya. Kikunosuke Toya kembali memerankan Denji dengan kejujuran emosional yang membuatnya mudah disukai. Tak ketinggalan, Beam, sang manusia-hiu yang disuarakan Natsuki Hanae, memberikan sentuhan humor absurd di tengah konflik brutal, menjaga keseimbangan antara tragedi dan tawa sepanjang film.
+
+    <br><br>
+    <strong>Lebih dari Sekadar Adaptasi</strong><br>
+    Jika <em>Demon Slayer: Infinity Castle</em> menonjolkan sisi drama dan aksi besar, maka <span style="color:#00796b;font-weight:bold;">Reze Arc</span> memilih pendekatan yang lebih intim dan eksperimental. Film ini menelusuri absurditas, kegilaan, serta sisi manusiawi Denji dengan cara yang kasar sekaligus tulus. Setiap frame digambar dengan gaya animasi tangan yang jarang ditemui di era CGI, menunjukkan keberanian MAPPA dalam menjaga keaslian karya. Hasilnya, sebuah pengalaman sinematik yang brutal, emosional, dan sangat berkesan.
+
+    <br><br>
+    <strong>Kesimpulan</strong><br>
+    <span style="color:crimson;font-weight:bold;">Chainsaw Man The Movie: Reze Arc</span> adalah perpaduan memikat antara romansa, tragedi, humor gelap, dan kekacauan berdarah. Dengan animasi memukau, musik yang menggugah, dan narasi yang emosional, film ini pantas disebut salah satu anime terbaik tahun 2025. Bagi penggemar setia, film ini wajib ditonton. Namun bagi penonton baru, Reze Arc tetap menawarkan pengalaman sinematik yang intens dan tak terlupakan—sebuah kisah cinta yang indah sekaligus menghancurkan. Film ini sudah bisa disaksikan di seluruh jaringan bioskop Indonesia mulai 26 September 2025.
+                </div>
+            </div>
+
+            <div class="article">
+                <div class="article-title">Timnas Sepak Mengalami Kekalahan</div>
+                <div class="article-meta">Senin, 13 Oktober 2025 | Olahraga</div>
+                <div class="article-content">
+                    Tim nasional sepak bola Indonesia mengalami kekalahan dalam pertandingan Iran.
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="floating-slideshow" id="floatingSlideshow">
+        <div class="slides">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAmqF2X1c8l-alPCuplrN8rbDYK4vkHjw_NQ&s" class="slide active" alt="Info 1">
+            <img src="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ78iNMxGS9lj-ELeaaXtenNAUzV6tStnvZp8lKAyXyRhWiglqZLVfe84mP4_zgG6V2AmYLVNHy5_iLANkiFkZBOzT6yxHFNaR5u.jpg?r=07d" class="slide" alt="Info 2">
+        </div>
+        <div class="slide-controls">
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+        <div class="caption" id="floatingCaption">
+            Info terbaru!
+        </div>
+    </div>
+    <script>
+
+    const slides = document.querySelectorAll('.slideshow .slide');
+    let currentSlide = 0;
+    function showSlide(idx) {
+        slides.forEach((s, i) => {
+            s.classList.toggle('active', i === idx);
+        });
+        currentSlide = idx;
+    }
+    document.querySelector('.slideshow .slide-controls .prev').onclick = () => {
+        showSlide((currentSlide - 1 + slides.length) % slides.length);
+    };
+    document.querySelector('.slideshow .slide-controls .next').onclick = () => {
+        showSlide((currentSlide + 1) % slides.length);
+    };
+
+    const floatingSlides = document.querySelectorAll('#floatingSlideshow .slide');
+    const floatingCaptions = [
+        "Info terbaru!",
+        "Jangan lewatkan berita menarik lainnya."
+    ];
+    let floatingCurrent = 0;
+    function showFloatingSlide(idx) {
+        floatingSlides.forEach((s, i) => {
+            s.classList.toggle('active', i === idx);
+        });
+        document.getElementById('floatingCaption').textContent = floatingCaptions[idx];
+        floatingCurrent = idx;
+    }
+    document.querySelector('#floatingSlideshow .slide-controls .prev').onclick = (e) => {
+        e.stopPropagation();
+        showFloatingSlide((floatingCurrent - 1 + floatingSlides.length) % floatingSlides.length);
+    };
+    document.querySelector('#floatingSlideshow .slide-controls .next').onclick = (e) => {
+        e.stopPropagation();
+        showFloatingSlide((floatingCurrent + 1) % floatingSlides.length);
+    };
+    setInterval(() => {
+        showFloatingSlide((floatingCurrent + 1) % floatingSlides.length);
+    }, 5000);
+    </script>
+</body>
+</html>
